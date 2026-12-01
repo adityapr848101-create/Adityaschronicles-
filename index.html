@@ -857,136 +857,6 @@
             background: #94a3b8;
         }
 
-        /* ===== YOUTUBE SUBSCRIBE POPUP ===== */
-        .yt-popup-overlay {
-            position: fixed;
-            inset: 0;
-            background: rgba(11, 26, 47, 0.55);
-            backdrop-filter: blur(6px);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            z-index: 9999;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.3s ease, visibility 0.3s ease;
-            padding: 20px;
-        }
-        .yt-popup-overlay.show {
-            opacity: 1;
-            visibility: visible;
-        }
-        .yt-popup {
-            background: #ffffff;
-            border-radius: var(--radius-xl);
-            max-width: 380px;
-            width: 100%;
-            padding: 32px 26px 26px;
-            text-align: center;
-            box-shadow: 0 30px 70px rgba(0, 0, 0, 0.25);
-            position: relative;
-            transform: translateY(18px) scale(0.96);
-            transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.2);
-        }
-        .yt-popup-overlay.show .yt-popup {
-            transform: translateY(0) scale(1);
-        }
-        .yt-popup .yt-icon {
-            width: 64px;
-            height: 64px;
-            border-radius: 50%;
-            background: #ff0000;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 14px;
-            box-shadow: 0 8px 24px rgba(255, 0, 0, 0.35);
-        }
-        .yt-popup .yt-icon svg {
-            width: 32px;
-            height: 32px;
-            fill: #ffffff;
-            margin-left: 3px;
-        }
-        .yt-popup h3 {
-            font-size: 1.25rem;
-            font-weight: 800;
-            color: var(--text);
-            letter-spacing: -0.2px;
-            margin-bottom: 6px;
-        }
-        .yt-popup p {
-            font-size: 0.85rem;
-            color: var(--muted);
-            margin-bottom: 20px;
-            line-height: 1.5;
-        }
-        .yt-popup .yt-subscribe-btn {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            width: 100%;
-            padding: 12px 20px;
-            border-radius: 40px;
-            background: #ff0000;
-            color: #ffffff;
-            font-weight: 700;
-            font-size: 0.9rem;
-            text-decoration: none;
-            border: none;
-            cursor: pointer;
-            transition: var(--transition);
-            box-shadow: 0 8px 20px rgba(255, 0, 0, 0.3);
-        }
-        .yt-popup .yt-subscribe-btn:hover {
-            background: #cc0000;
-            transform: translateY(-2px);
-            box-shadow: 0 12px 26px rgba(255, 0, 0, 0.4);
-        }
-        .yt-popup .yt-close-btn {
-            display: block;
-            width: 100%;
-            margin-top: 10px;
-            padding: 10px 20px;
-            border-radius: 40px;
-            background: transparent;
-            color: var(--muted);
-            font-weight: 600;
-            font-size: 0.8rem;
-            border: none;
-            cursor: pointer;
-            transition: var(--transition);
-            font-family: inherit;
-        }
-        .yt-popup .yt-close-btn:hover {
-            color: var(--text);
-            background: rgba(0, 0, 0, 0.04);
-        }
-        .yt-popup .yt-popup-close-x {
-            position: absolute;
-            top: 12px;
-            right: 14px;
-            width: 30px;
-            height: 30px;
-            border-radius: 50%;
-            border: none;
-            background: rgba(0, 0, 0, 0.04);
-            color: var(--muted);
-            font-size: 1rem;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: var(--transition);
-            line-height: 1;
-            font-family: inherit;
-        }
-        .yt-popup .yt-popup-close-x:hover {
-            background: rgba(0, 0, 0, 0.1);
-            color: var(--text);
-        }
-
         /* ===== IFRAME FULLSCREEN OVERLAY ===== */
         .iframe-overlay {
             position: fixed;
@@ -1162,12 +1032,6 @@
             .social-btn .social-icon {
                 font-size: 0.9rem;
             }
-            .yt-popup {
-                padding: 26px 20px 20px;
-            }
-            .yt-popup h3 {
-                font-size: 1.1rem;
-            }
             .iframe-topbar {
                 padding: 10px 12px;
                 gap: 8px;
@@ -1313,7 +1177,7 @@
                 <a href="https://t.me/AdityasChronicles" target="_blank" class="social-btn telegram" aria-label="Telegram">
                     <span class="social-icon">✈</span> Telegram
                 </a>
-                <a href="https://www.instagram.com/ai2aditya?stkn=MW95cmh2dHpqaGd0aw==" target="_blank" class="social-btn instagram" aria-label="Instagram">
+                <a href="https://www.instagram.com/adityas_chronicles?stkn=MW95cmh2dHpqaGd0aw%3D%3D" target="_blank" class="social-btn instagram" aria-label="Instagram">
                     <span class="social-icon">📸</span> Instagram
                 </a>
                 <a href="https://whatsapp.com/channel/0029Vb9NYS2A2pL68kRued2P" target="_blank" class="social-btn whatsapp" aria-label="WhatsApp">
@@ -1323,26 +1187,8 @@
             
             <p>© 2026 Aditya's Chronicles · Light theme · Made for 2027 aspirants. All materials for educational use.</p>
             <div class="footer-links">
-                <a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a>
+                <a href="#">About</a><a href="#">Contact</a><a href="#">Privacy</a><a href="#">Terms</a>
             </div>
-        </div>
-    </div>
-
-    <!-- ===== YOUTUBE SUBSCRIBE POPUP ===== -->
-    <div class="yt-popup-overlay" id="ytPopupOverlay">
-        <div class="yt-popup">
-            <button class="yt-popup-close-x" onclick="closeYtPopup()" aria-label="Close">✕</button>
-            <div class="yt-icon">
-                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                </svg>
-            </div>
-            <h3>Subscribe to Aditya's Chronicles</h3>
-            <p>Get free study sessions, practice & PDF notes for NEET, JEE & CBSE 2027.</p>
-            <a href="https://youtube.com/@adityas_chronicles?si=daa4kZ_OTSPUNebO" target="_blank" class="yt-subscribe-btn" onclick="closeYtPopup()">
-                ▶ Subscribe on YouTube
-            </a>
-            <button class="yt-close-btn" onclick="closeYtPopup()">Maybe Later</button>
         </div>
     </div>
 
@@ -1371,10 +1217,11 @@
         firebase.initializeApp(firebaseConfig);
         const db = firebase.firestore();
 
+        
         // ============ SUBJECTS DATA ============
         const subjects = {
-            '11th-Biology': { class: '11th', subject: 'Biology', icon: '🧬', color: 'bio', chapters: ['The Living World', 'Biological Classification', 'Plant Kingdom', 'Animal Kingdom', 'Morphology of Flowering Plants', 'Anatomy of Flowering Plants', 'Structural Organisation in Animals', 'Cell: The Unit of Life', 'Biomolecules', 'Cell Cycle and Cell Division', 'Photosynthesis in Higher Plants', 'Respiration in Plants', 'Plant Growth and Development', 'Breathing and Exchange of Gases', 'Body Fluids and Circulation', 'Excretory Products and Elimination', 'Locomotion and Movement', 'Neural Control and Coordination', 'Chemical Coordination and Integration', 'Digestion and Absorption', 'Mineral Nutrition', 'Transport in Plants'] },
-            '12th-Biology': { class: '12th', subject: 'Biology', icon: '🔬', color: 'bio', chapters: ['Reproduction in Organisms', 'Sexual Reproduction in Flowering Plants', 'Human Reproduction', 'Reproductive Health', 'Principles of Inheritance and Variation', 'Molecular Basis of Inheritance', 'Evolution', 'Human Health and Disease', 'Strategies for Enhancement in Food Production', 'Microbes in Human Welfare', 'Biotechnology: Principles and Processes', 'Biotechnology and Its Applications', 'Organisms and Populations', 'Ecosystem', 'Biodiversity and Conservation', 'Environmental Issues'] },
+            '11th-Biology': { class: '11th', subject: 'Biology', icon: '🧬', color: 'bio', chapters: ['The Living World', 'Biological Classification', 'Plant Kingdom', 'Animal Kingdom', 'Morphology of Flowering Plants', 'Anatomy of Flowering Plants', 'Structural Organisation in Animals', 'Cell: The Unit of Life', 'Biomolecules', 'Cell Cycle and Cell Division', 'Photosynthesis in Higher Plants', 'Respiration in Plants', 'Plant Growth and Development', 'Breathing and Exchange of Gases', 'Body Fluids and Circulation', 'Excretory Products and Elimination', 'Locomotion and Movement', 'Neural Control and Coordination', 'Chemical Coordination and Integration', 'Digestion and Absorption', 'Mineral Nutrition', 'Transport in Plants' , 'NEET Khazana'] },
+            '12th-Biology': { class: '12th', subject: 'Biology', icon: '🔬', color: 'bio', chapters: ['Reproduction in Organisms', 'Sexual Reproduction in Flowering Plants', 'Human Reproduction', 'Reproductive Health', 'Principles of Inheritance and Variation', 'Molecular Basis of Inheritance', 'Evolution', 'Human Health and Disease', 'Strategies for Enhancement in Food Production', 'Microbes in Human Welfare', 'Biotechnology: Principles and Processes', 'Biotechnology and Its Applications', 'Organisms and Populations', 'Ecosystem', 'Biodiversity and Conservation', 'Environmental Issues' , 'NEET Khazana'] },
             '11th-Chemistry': { class: '11th', subject: 'Chemistry', icon: '⚗️', color: 'chem', chapters: ['Some Basic Concepts of Chemistry', 'Structure of Atom', 'Classification of Elements and Periodicity', 'Chemical Bonding and Molecular Structure', 'States of Matter', 'Thermodynamics', 'Equilibrium', 'Redox Reactions', 'Hydrogen', 'The s-Block Elements', 'The p-Block Elements', 'Organic Chemistry - Basic Principles', 'Hydrocarbons', 'Environmental Chemistry'] },
             '12th-Chemistry': { class: '12th', subject: 'Chemistry', icon: '🧪', color: 'chem', chapters: ['The Solid State', 'Solutions', 'Electrochemistry', 'Chemical Kinetics', 'Surface Chemistry', 'General Principles of Metallurgy', 'The p-Block Elements', 'The d and f Block Elements', 'Coordination Compounds', 'Haloalkanes and Haloarenes', 'Alcohols, Phenols and Ethers', 'Aldehydes, Ketones and Carboxylic Acids', 'Amines', 'Biomolecules', 'Polymers', 'Chemistry in Everyday Life'] },
             '11th-Physics': { class: '11th', subject: 'Physics', icon: '⚡', color: 'phy', chapters: ['Physical World', 'Units and Measurements', 'Motion in a Straight Line', 'Motion in a Plane', 'Laws of Motion', 'Work, Energy and Power', 'System of Particles and Rotational Motion', 'Gravitation', 'Mechanical Properties of Solids', 'Mechanical Properties of Fluids', 'Thermal Properties of Matter', 'Thermodynamics', 'Kinetic Theory', 'Oscillations', 'Waves'] },
@@ -1600,31 +1447,12 @@
             return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
         }
 
-        // ============ YOUTUBE POPUP ============
-        function closeYtPopup() {
-            document.getElementById('ytPopupOverlay').classList.remove('show');
-        }
-
-        // Show popup on every page load
-        window.addEventListener('load', function() {
-            setTimeout(function() {
-                document.getElementById('ytPopupOverlay').classList.add('show');
-            }, 800);
-        });
-
-        // Close on overlay click (outside popup)
-        document.getElementById('ytPopupOverlay').addEventListener('click', function(e) {
-            if (e.target === this) closeYtPopup();
-        });
-
         // ============ ESCAPE KEY HANDLER ============
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape') {
-                // Close iframe overlay first if open
+                // Close iframe overlay if open
                 if (document.getElementById('iframeOverlay').classList.contains('show')) {
                     closeIframe();
-                } else {
-                    closeYtPopup();
                 }
             }
         });
